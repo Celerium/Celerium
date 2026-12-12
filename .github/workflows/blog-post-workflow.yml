@@ -1,16 +1,21 @@
 name: Latest blog post workflow
 on:
   schedule:
-    # Runs every hour
+    # Runs once a day at 01:30 UTC
     - cron: '30 1 * * *'
-  workflow_dispatch:
+  workflow_dispatch: # Allows manual runs from the Actions tab
+
+permissions:
+  contents: write # Needed to commit the updated README
 
 jobs:
   update-readme-with-blog:
     name: Update this repo's README with latest blog posts
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Pull in latest blog posts
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://celerium.org/feed/"
