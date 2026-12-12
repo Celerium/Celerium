@@ -1,34 +1,46 @@
-### Hi there, I'm David - aka [Celerium][website] 👋
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0078D4,100:5C2D91&section=header" width="100%" alt="" />
+ 
+<h1 align="center">Hi, I'm Celerium 👋</h1>
+ 
+<p align="center">
+  <a href="https://celerium.org">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=0078D4&center=true&vCenter=true&width=520&lines=PowerShell+tinkerer+%E2%9A%A1;Blogger+at+celerium.org+%F0%9F%93%9D;Learning+everything+(a+bit+too+eagerly)+%F0%9F%A4%A3" alt="Typing animation" />
+  </a>
+</p>
+ 
+<p align="center">
+  <a href="https://celerium.org"><img src="https://img.shields.io/badge/Blog-celerium.org-0078D4?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" /></a>
+  <a href="https://celerium.org/#/about"><img src="https://img.shields.io/badge/About-me-5C2D91?style=for-the-badge" alt="About" /></a>
+  <a href="https://celerium.org/#/contact"><img src="https://img.shields.io/badge/Contact-say%20hi-2ea44f?style=for-the-badge" alt="Contact" /></a>
+  <a href="https://www.reddit.com/user/CeleriumIO"><img src="https://img.shields.io/badge/Reddit-CeleriumIO-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+</p>
+ 
 <br>
-
-- 🔭 I’m currently working on ... My blogs on https://Celerium.org
-- 🌱 I’m currently trying to learning everything 🤣
-- 👯 I’m looking to share my ideas to help others grow
-- ⚡ Learn more about me at https://celerium.org/#/about
-
-### Connect with me:
-
-[<img align="left" alt="Celerium.org" width="22px" src="https://cdn-icons-png.flaticon.com/512/718/718110.png" />][websitecontact]
-[<img align="left" alt="Celerium.org" width="22px" src="https://www.iconpacks.net/icons/2/free-reddit-logo-icon-2436-thumb.png" />][reddit]
-
+ 
+```powershell
+PS C:\> Get-Celerium
+ 
+Name     : Celerium
+Role     : PowerShell tinkerer & blogger
+Building : API wrappers, automation & the occasional random project
+Learning : Everything 🤣
+Mission  : Share ideas, help others grow
+```
+ 
 <br>
-
-### Languages and Tools:
-
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][website]
-[<img align="left" alt="PowerShell" width="26px" src="https://upload.wikimedia.org/wikipedia/commons/a/af/PowerShell_Core_6.0_icon.png" />][website]
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />][website]
-[<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />][website]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />][website]
-
+ 
+## 🧰 Toolbox
+ 
+<p>
+  <a href="https://celerium.org">
+    <img src="https://skillicons.dev/icons?i=powershell,vscode,html,css,js,python" alt="PowerShell, VS Code, HTML, CSS, JavaScript, Python" />
+  </a>
+</p>
+ 
 <br>
-<br>
-
----
-
-### 📕 Latest Blog Posts
-
+ 
+## 📕 Latest Blog Posts
+ 
 <!-- BLOG-POST-LIST:START -->
 - [PowerShell: SentinelOne PowerShell Wrapper](https://celerium.org/powershell-sentinelone-powershell-wrapper/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-sentinelone-powershell-wrapper)
 - [PowerShell: PokeDex PowerShell Wrapper](https://celerium.org/powershell-pokedex-powershell-wrapper/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-pokedex-powershell-wrapper)
@@ -36,10 +48,12 @@
 - [PowerShell: Send to Teams Channel &lpar;Pokemon&rpar;](https://celerium.org/powershell-send-to-teams-channel-pokemon/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-send-to-teams-channel-pokemon)
 - [PowerShell: Send to Teams Channel &lpar;Dog Facts\Images&rpar;](https://celerium.org/powershell-send-to-teams-channel-dog-factsimages/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-send-to-teams-channel-dog-factsimages)
 <!-- BLOG-POST-LIST:END -->
-
-➡️ [more blog posts...](https://celerium.org)
-
-
-[website]: https://celerium.org
-[websitecontact]: https://celerium.org/#/contact
-[Reddit]:  https://www.reddit.com/user/CeleriumIO
+ 
+➡️ [Read more on celerium.org](https://celerium.org)
+ 
+<br>
+ 
+<p align="center"><i>"It works on my machine." — every script I've ever written 😅</i></p>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0078D4,100:5C2D91&section=footer" width="100%" alt="" />
+ 
