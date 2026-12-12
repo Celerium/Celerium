@@ -19,7 +19,5 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://celerium.org/feed/"
-          user_agent: "Mozilla/5.0 (compatible; CeleriumReadmeBot/1.0; +https://celerium.org)"
-          accept_header: "application/rss+xml, application/xml, text/xml, */*"
           retry_count: 3
           retry_wait_time: 5
