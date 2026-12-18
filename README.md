@@ -42,11 +42,11 @@ Mission  : Share ideas, help others grow
 ## 📕 Latest Blog Posts
  
 <!-- BLOG-POST-LIST:START -->
+- [Celerium.SentinelOne v1.1.0: New Spec Tooling and File Download Fixes](https://celerium.org/celerium-sentinelone-v1-1-0-new-spec-tooling-and-file-download-fixes/?utm_source=rss&utm_medium=rss&utm_campaign=celerium-sentinelone-v1-1-0-new-spec-tooling-and-file-download-fixes)
+- [Celerium.ITGlue v2.2.0: New Contact Endpoints and Query Parameters](https://celerium.org/celerium-itglue-v2-2-0-new-contact-endpoints-and-query-parameters/?utm_source=rss&utm_medium=rss&utm_campaign=celerium-itglue-v2-2-0-new-contact-endpoints-and-query-parameters)
+- [Celerium.vPenTest v1.1.0: Keeping Up With Changes to the vPenTest API v3 Spec](https://celerium.org/celerium-vpentest-v1-1-0-keeping-up-with-changes-to-the-vpentest-api-v3-spec/?utm_source=rss&utm_medium=rss&utm_campaign=celerium-vpentest-v1-1-0-keeping-up-with-changes-to-the-vpentest-api-v3-spec)
 - [PowerShell: SentinelOne PowerShell Wrapper](https://celerium.org/powershell-sentinelone-powershell-wrapper/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-sentinelone-powershell-wrapper)
 - [PowerShell: PokeDex PowerShell Wrapper](https://celerium.org/powershell-pokedex-powershell-wrapper/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-pokedex-powershell-wrapper)
-- [PowerShell: FanartTV PowerShell Wrapper](https://celerium.org/powershell-fanarttv-powershell-wrapper/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-fanarttv-powershell-wrapper)
-- [PowerShell: Send to Teams Channel &lpar;Pokemon&rpar;](https://celerium.org/powershell-send-to-teams-channel-pokemon/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-send-to-teams-channel-pokemon)
-- [PowerShell: Send to Teams Channel &lpar;Dog Facts\Images&rpar;](https://celerium.org/powershell-send-to-teams-channel-dog-factsimages/?utm_source=rss&utm_medium=rss&utm_campaign=powershell-send-to-teams-channel-dog-factsimages)
 <!-- BLOG-POST-LIST:END -->
  
 ➡️ [Read more on celerium.org](https://celerium.org)
